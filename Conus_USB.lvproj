@@ -545,7 +545,15 @@
 				<Property Name="Source[0].name" Type="Str">Conus_USB</Property>
 				<Property Name="Source[0].tag" Type="Ref">/My Computer/Build Specifications/Conus_USB</Property>
 				<Property Name="Source[0].type" Type="Str">EXE</Property>
-				<Property Name="SourceCount" Type="Int">1</Property>
+				<Property Name="Source[1].dest" Type="Str">{A5B88828-3D1A-4214-B60E-483F4808DD5D}</Property>
+				<Property Name="Source[1].name" Type="Str">Informe.xlsm</Property>
+				<Property Name="Source[1].tag" Type="Ref">/My Computer/Informe.xlsm</Property>
+				<Property Name="Source[1].type" Type="Str">File</Property>
+				<Property Name="Source[2].dest" Type="Str">{A5B88828-3D1A-4214-B60E-483F4808DD5D}</Property>
+				<Property Name="Source[2].name" Type="Str">CONUS_USB_02_2017_OK.NCE</Property>
+				<Property Name="Source[2].tag" Type="Ref">/My Computer/CONUS_USB_02_2017_OK.NCE</Property>
+				<Property Name="Source[2].type" Type="Str">File</Property>
+				<Property Name="SourceCount" Type="Int">3</Property>
 			</Item>
 		</Item>
 	</Item>
