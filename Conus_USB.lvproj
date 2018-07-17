@@ -255,7 +255,7 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{2A184781-029C-4DA6-9A42-F15A04BEBB15}</Property>
-				<Property Name="Bld_version.major" Type="Int">4</Property>
+				<Property Name="Bld_version.major" Type="Int">5</Property>
 				<Property Name="Destination[0].destName" Type="Str">ConusUSB.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../Builds/ConusUSB.exe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
@@ -266,7 +266,7 @@
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Conus2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{DC767AF7-4D27-43F7-A421-C7F0F07B9CCE}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{949F90D4-3359-4F84-87C6-416B771D50EB}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
@@ -280,7 +280,7 @@
 				<Property Name="TgtF_companyName" Type="Str">Instruments J.Bot,S.A.</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">Conus_USB</Property>
 				<Property Name="TgtF_internalName" Type="Str">Conus_USB</Property>
-				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2014-2017</Property>
+				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2014-2018</Property>
 				<Property Name="TgtF_productName" Type="Str">Conus_USB</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{B5E504F9-B2CC-419A-BD03-C0E9FDA0008A}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">ConusUSB.exe</Property>
