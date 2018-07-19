@@ -251,13 +251,13 @@
 				<Property Name="Bld_buildSpecName" Type="Str">Conus_USB</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../Builds</Property>
+				<Property Name="Bld_localDestDir" Type="Path">..</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{2A184781-029C-4DA6-9A42-F15A04BEBB15}</Property>
 				<Property Name="Bld_version.major" Type="Int">4</Property>
 				<Property Name="Destination[0].destName" Type="Str">ConusUSB.exe</Property>
-				<Property Name="Destination[0].path" Type="Path">../Builds/ConusUSB.exe</Property>
+				<Property Name="Destination[0].path" Type="Path">../ConusUSB.exe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
 				<Property Name="Destination[0].type" Type="Str">App</Property>
@@ -266,7 +266,7 @@
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Conus2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{509B4076-E5C7-4926-80AE-DE0707672FD9}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{9DABD50D-1161-46E2-8ED9-CA805AFD5B5A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
@@ -278,6 +278,7 @@
 				<Property Name="Source[2].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">3</Property>
 				<Property Name="TgtF_companyName" Type="Str">Instruments J.Bot,S.A.</Property>
+				<Property Name="TgtF_enableDebugging" Type="Bool">true</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">Conus_USB</Property>
 				<Property Name="TgtF_internalName" Type="Str">Conus_USB</Property>
 				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2014-2017</Property>
