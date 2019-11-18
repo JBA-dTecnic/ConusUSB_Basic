@@ -24,11 +24,11 @@
 		<Item Name="Calibratge.vi" Type="VI" URL="../Calibratge.vi"/>
 		<Item Name="Comanament_States2.vi" Type="VI" URL="../Comanament_States2.vi"/>
 		<Item Name="ControlFiAssaig.vi" Type="VI" URL="../ControlFiAssaig.vi"/>
-		<Item Name="Conus_USB.vi" Type="VI" URL="../Conus_USB.vi"/>
 		<Item Name="ConverteixAD.vi" Type="VI" URL="../ConverteixAD.vi"/>
 		<Item Name="FormatDades.vi" Type="VI" URL="../FormatDades.vi"/>
 		<Item Name="olimpic_filter (SubVI).vi" Type="VI" URL="../olimpic_filter (SubVI).vi"/>
 		<Item Name="PasaUnitatsString_a_ListBox.vi" Type="VI" URL="../PasaUnitatsString_a_ListBox.vi"/>
+		<Item Name="Conus_USB.vi" Type="VI" URL="../Conus_USB.vi"/>
 		<Item Name="Password.vi" Type="VI" URL="../Password.vi"/>
 		<Item Name="Pulse_Memory_buton.vi" Type="VI" URL="../Pulse_Memory_buton.vi"/>
 		<Item Name="SortidaAnalogicaUSB.vi" Type="VI" URL="../SortidaAnalogicaUSB.vi"/>
@@ -39,7 +39,6 @@
 		<Item Name="_Excel Dynamic VIs.vi" Type="VI" URL="/&lt;vilib&gt;/addons/_office/_exclsub.llb/_Excel Dynamic VIs.vi"/>
 		<Item Name="GuardaValorsPantalla.vi" Type="VI" URL="../GuardaValorsPantalla.vi"/>
 		<Item Name="LlegeixValorsPantalla.vi" Type="VI" URL="../LlegeixValorsPantalla.vi"/>
-		<Item Name="CONUS_USB_02_2017_OK.NCE" Type="Document" URL="../CONUS_USB_02_2017_OK.NCE"/>
 		<Item Name="EvaluaParoEmergencia.vi" Type="VI" URL="../EvaluaParoEmergencia.vi"/>
 		<Item Name="CreaInformeExcel.vi" Type="VI" URL="../CreaInformeExcel.vi"/>
 		<Item Name="Informe.xlsm" Type="Document" URL="../Informe.xlsm"/>
@@ -48,6 +47,12 @@
 		<Item Name="Control 3.ctl" Type="VI" URL="../Control 3.ctl"/>
 		<Item Name="Control 4_Uni_Forca.ctl" Type="VI" URL="../Control 4_Uni_Forca.ctl"/>
 		<Item Name="Módul_Idioma.vi" Type="VI" URL="../Módul_Idioma.vi"/>
+		<Item Name="CONUS_USB_05_2019_OK.NCE" Type="Document" URL="../CONUS_USB_05_2019_OK.NCE"/>
+		<Item Name="LecturaGrosor.vi" Type="VI" URL="../LecturaGrosor.vi"/>
+		<Item Name="DatosEnsayo.vi" Type="VI" URL="../DatosEnsayo.vi"/>
+		<Item Name="CalculsGlovel.vi" Type="VI" URL="../CalculsGlovel.vi"/>
+		<Item Name="EntraTensionSet.vi" Type="VI" URL="../EntraTensionSet.vi"/>
+		<Item Name="EntraTaber.vi" Type="VI" URL="../EntraTaber.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="DAQmx Start Task.vi" Type="VI" URL="/&lt;vilib&gt;/DAQmx/configure/task.llb/DAQmx Start Task.vi"/>
@@ -231,6 +236,42 @@
 				<Item Name="DAQmx Read (Counter 2D DBL NChan NSamp).vi" Type="VI" URL="/&lt;vilib&gt;/DAQmx/read.llb/DAQmx Read (Counter 2D DBL NChan NSamp).vi"/>
 				<Item Name="DAQmx Read (Counter 2D U32 NChan NSamp).vi" Type="VI" URL="/&lt;vilib&gt;/DAQmx/read.llb/DAQmx Read (Counter 2D U32 NChan NSamp).vi"/>
 				<Item Name="Create Registry Key.vi" Type="VI" URL="/&lt;vilib&gt;/registry/registry.llb/Create Registry Key.vi"/>
+				<Item Name="VISA Open Access Mode.ctl" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Open Access Mode.ctl"/>
+				<Item Name="GetHelpDir.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/GetHelpDir.vi"/>
+				<Item Name="BuildHelpPath.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/BuildHelpPath.vi"/>
+				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
+				<Item Name="Get String Text Bounds.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Get String Text Bounds.vi"/>
+				<Item Name="Get Text Rect.vi" Type="VI" URL="/&lt;vilib&gt;/picture/picture.llb/Get Text Rect.vi"/>
+				<Item Name="Convert property node font to graphics font.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Convert property node font to graphics font.vi"/>
+				<Item Name="Longest Line Length in Pixels.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Longest Line Length in Pixels.vi"/>
+				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
+				<Item Name="Three Button Dialog CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog CORE.vi"/>
+				<Item Name="Three Button Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog.vi"/>
+				<Item Name="DialogTypeEnum.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/DialogTypeEnum.ctl"/>
+				<Item Name="Not Found Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Not Found Dialog.vi"/>
+				<Item Name="Set Bold Text.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Set Bold Text.vi"/>
+				<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
+				<Item Name="eventvkey.ctl" Type="VI" URL="/&lt;vilib&gt;/event_ctls.llb/eventvkey.ctl"/>
+				<Item Name="TagReturnType.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/TagReturnType.ctl"/>
+				<Item Name="ErrWarn.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/ErrWarn.ctl"/>
+				<Item Name="Details Display Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Details Display Dialog.vi"/>
+				<Item Name="Find Tag.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Find Tag.vi"/>
+				<Item Name="Format Message String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Format Message String.vi"/>
+				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
+				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
+				<Item Name="Error Code Database.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Code Database.vi"/>
+				<Item Name="GetRTHostConnectedProp.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/GetRTHostConnectedProp.vi"/>
+				<Item Name="Set String Value.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Set String Value.vi"/>
+				<Item Name="Check Special Tags.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Check Special Tags.vi"/>
+				<Item Name="General Error Handler Core CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/General Error Handler Core CORE.vi"/>
+				<Item Name="DialogType.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/DialogType.ctl"/>
+				<Item Name="General Error Handler.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/General Error Handler.vi"/>
+				<Item Name="Write Spreadsheet String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Spreadsheet String.vi"/>
+				<Item Name="Write To Spreadsheet File (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write To Spreadsheet File (string).vi"/>
+				<Item Name="Write To Spreadsheet File (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write To Spreadsheet File (I64).vi"/>
+				<Item Name="Write To Spreadsheet File (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write To Spreadsheet File (DBL).vi"/>
+				<Item Name="Write To Spreadsheet File.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write To Spreadsheet File.vi"/>
+				<Item Name="VISA Find Search Mode.ctl" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Find Search Mode.ctl"/>
 			</Item>
 			<Item Name="nilvaiu.dll" Type="Document" URL="nilvaiu.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -241,6 +282,7 @@
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
+			<Item Name="GuardaFitxerUnitats.vi" Type="VI" URL="../GuardaFitxerUnitats.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Conus_USB" Type="EXE">
@@ -266,7 +308,7 @@
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Conus2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{47BEC59D-141F-4861-92F1-4392D1FDC738}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{A30D82DD-9141-404D-9974-B79C80AF4E2F}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
@@ -546,7 +588,15 @@
 				<Property Name="Source[0].name" Type="Str">Conus_USB</Property>
 				<Property Name="Source[0].tag" Type="Ref">/My Computer/Build Specifications/Conus_USB</Property>
 				<Property Name="Source[0].type" Type="Str">EXE</Property>
-				<Property Name="SourceCount" Type="Int">1</Property>
+				<Property Name="Source[1].dest" Type="Str">{A5B88828-3D1A-4214-B60E-483F4808DD5D}</Property>
+				<Property Name="Source[1].name" Type="Str">Informe.xlsm</Property>
+				<Property Name="Source[1].tag" Type="Ref">/My Computer/Informe.xlsm</Property>
+				<Property Name="Source[1].type" Type="Str">File</Property>
+				<Property Name="Source[2].dest" Type="Str">{A5B88828-3D1A-4214-B60E-483F4808DD5D}</Property>
+				<Property Name="Source[2].name" Type="Str">CONUS_USB_05_2019_OK.NCE</Property>
+				<Property Name="Source[2].tag" Type="Ref">/My Computer/CONUS_USB_05_2019_OK.NCE</Property>
+				<Property Name="Source[2].type" Type="Str">File</Property>
+				<Property Name="SourceCount" Type="Int">3</Property>
 			</Item>
 		</Item>
 	</Item>
