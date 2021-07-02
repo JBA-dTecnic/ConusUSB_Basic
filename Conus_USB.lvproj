@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="14008000">
+<Project Type="Project" LVVersion="17008000">
 	<Property Name="CCSymbols" Type="Str">VersioRubiIndustrial,0;</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">false</Property>
 	<Property Name="NI.Project.Description" Type="Str"></Property>
@@ -20,8 +20,6 @@
 			<Item Name="WriteCal.vi" Type="VI" URL="../ReadCal Folder/WriteCal.vi"/>
 		</Item>
 		<Item Name="About.vi" Type="VI" URL="../About.vi"/>
-		<Item Name="AdquisicioDadesUSB.vi" Type="VI" URL="../AdquisicioDadesUSB.vi"/>
-		<Item Name="Calibratge.vi" Type="VI" URL="../Calibratge.vi"/>
 		<Item Name="Comanament_States2.vi" Type="VI" URL="../Comanament_States2.vi"/>
 		<Item Name="ControlFiAssaig.vi" Type="VI" URL="../ControlFiAssaig.vi"/>
 		<Item Name="Conus_USB.vi" Type="VI" URL="../Conus_USB.vi"/>
@@ -39,7 +37,6 @@
 		<Item Name="_Excel Dynamic VIs.vi" Type="VI" URL="/&lt;vilib&gt;/addons/_office/_exclsub.llb/_Excel Dynamic VIs.vi"/>
 		<Item Name="GuardaValorsPantalla.vi" Type="VI" URL="../GuardaValorsPantalla.vi"/>
 		<Item Name="LlegeixValorsPantalla.vi" Type="VI" URL="../LlegeixValorsPantalla.vi"/>
-		<Item Name="CONUS_USB_02_2017_OK.NCE" Type="Document" URL="../CONUS_USB_02_2017_OK.NCE"/>
 		<Item Name="EvaluaParoEmergencia.vi" Type="VI" URL="../EvaluaParoEmergencia.vi"/>
 		<Item Name="CreaInformeExcel.vi" Type="VI" URL="../CreaInformeExcel.vi"/>
 		<Item Name="Informe.xlsm" Type="Document" URL="../Informe.xlsm"/>
@@ -48,6 +45,9 @@
 		<Item Name="Control 3.ctl" Type="VI" URL="../Control 3.ctl"/>
 		<Item Name="Control 4_Uni_Forca.ctl" Type="VI" URL="../Control 4_Uni_Forca.ctl"/>
 		<Item Name="Módul_Idioma.vi" Type="VI" URL="../Módul_Idioma.vi"/>
+		<Item Name="AdquisicioDadesUSB_Kordas.vi" Type="VI" URL="../AdquisicioDadesUSB_Kordas.vi"/>
+		<Item Name="CalibratgeKordas.vi" Type="VI" URL="../CalibratgeKordas.vi"/>
+		<Item Name="Conus2.ico" Type="Document" URL="../../ConusUSB_Auto/Conus2.ico"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="DAQmx Start Task.vi" Type="VI" URL="/&lt;vilib&gt;/DAQmx/configure/task.llb/DAQmx Start Task.vi"/>
@@ -273,8 +273,8 @@
 				<Property Name="Destination[1].path" Type="Path">../Builds/Ficheros</Property>
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Conus2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{47BEC59D-141F-4861-92F1-4392D1FDC738}</Property>
+				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Item[@Label='Conus2.ico' and @Type='Document']</Property>
+				<Property Name="Source[0].itemID" Type="Str">{5D88EF7C-2F5B-47C1-8644-D318CFA12135}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
@@ -301,46 +301,34 @@
 				<Property Name="Destination[0].type" Type="Str">userFolder</Property>
 				<Property Name="DestinationCount" Type="Int">1</Property>
 				<Property Name="DistPart[0].flavorID" Type="Str">DefaultFull</Property>
-				<Property Name="DistPart[0].productID" Type="Str">{4CD2BAF2-95E7-407B-9661-16C4DA981591}</Property>
-				<Property Name="DistPart[0].productName" Type="Str">NI LabVIEW Run-Time Engine 2014 (64-bit)</Property>
+				<Property Name="DistPart[0].productID" Type="Str">{64F78859-E462-491A-AFD3-F4F58EE22932}</Property>
+				<Property Name="DistPart[0].productName" Type="Str">NI LabVIEW Runtime 2017 (64-bit)</Property>
 				<Property Name="DistPart[0].SoftDep[0].exclude" Type="Bool">false</Property>
 				<Property Name="DistPart[0].SoftDep[0].productName" Type="Str">NI ActiveX Container (64-bit)</Property>
 				<Property Name="DistPart[0].SoftDep[0].upgradeCode" Type="Str">{1038A887-23E1-4289-B0BD-0C4B83C6BA21}</Property>
 				<Property Name="DistPart[0].SoftDep[1].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[1].productName" Type="Str">NI Service Locator 14.0</Property>
-				<Property Name="DistPart[0].SoftDep[1].upgradeCode" Type="Str">{B235B862-6A92-4A04-A8B2-6D71F777DE67}</Property>
-				<Property Name="DistPart[0].SoftDep[10].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[10].productName" Type="Str">NI Deployment Framework 2014</Property>
-				<Property Name="DistPart[0].SoftDep[10].upgradeCode" Type="Str">{838942E4-B73C-492E-81A3-AA1E291FD0DC}</Property>
-				<Property Name="DistPart[0].SoftDep[11].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[0].SoftDep[11].productName" Type="Str">NI Error Reporting 2014 (64-bit)</Property>
-				<Property Name="DistPart[0].SoftDep[11].upgradeCode" Type="Str">{785BE224-E5B2-46A5-ADCB-55C949B5C9C7}</Property>
+				<Property Name="DistPart[0].SoftDep[1].productName" Type="Str">NI Logos 5.9</Property>
+				<Property Name="DistPart[0].SoftDep[1].upgradeCode" Type="Str">{5E4A4CE3-4D06-11D4-8B22-006008C16337}</Property>
 				<Property Name="DistPart[0].SoftDep[2].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[2].productName" Type="Str">Math Kernel Libraries</Property>
-				<Property Name="DistPart[0].SoftDep[2].upgradeCode" Type="Str">{3BDD0408-2F90-4B42-9777-5ED1D4BE67A8}</Property>
-				<Property Name="DistPart[0].SoftDep[3].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[3].productName" Type="Str">NI Logos 5.6</Property>
-				<Property Name="DistPart[0].SoftDep[3].upgradeCode" Type="Str">{5E4A4CE3-4D06-11D4-8B22-006008C16337}</Property>
-				<Property Name="DistPart[0].SoftDep[4].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[4].productName" Type="Str">NI TDM Streaming 2.4</Property>
-				<Property Name="DistPart[0].SoftDep[4].upgradeCode" Type="Str">{4CD11BE6-6BB7-4082-8A27-C13771BC309B}</Property>
+				<Property Name="DistPart[0].SoftDep[2].productName" Type="Str">NI TDM Streaming 17.0</Property>
+				<Property Name="DistPart[0].SoftDep[2].upgradeCode" Type="Str">{4CD11BE6-6BB7-4082-8A27-C13771BC309B}</Property>
+				<Property Name="DistPart[0].SoftDep[3].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[0].SoftDep[3].productName" Type="Str">NI VC2008MSMs</Property>
+				<Property Name="DistPart[0].SoftDep[3].upgradeCode" Type="Str">{FDA3F8BB-BAA9-45D7-8DC7-22E1F5C76315}</Property>
+				<Property Name="DistPart[0].SoftDep[4].exclude" Type="Bool">false</Property>
+				<Property Name="DistPart[0].SoftDep[4].productName" Type="Str">NI VC2010MSMs</Property>
+				<Property Name="DistPart[0].SoftDep[4].upgradeCode" Type="Str">{EFBA6F9E-F934-4BD7-AC51-60CCA480489C}</Property>
 				<Property Name="DistPart[0].SoftDep[5].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[5].productName" Type="Str">NI LabVIEW Web Server 2014 (64-bit)</Property>
-				<Property Name="DistPart[0].SoftDep[5].upgradeCode" Type="Str">{0EBB88E3-7F03-48FD-BA42-29A1B3BEE0B1}</Property>
+				<Property Name="DistPart[0].SoftDep[5].productName" Type="Str">NI mDNS Responder 14.0</Property>
+				<Property Name="DistPart[0].SoftDep[5].upgradeCode" Type="Str">{9607874B-4BB3-42CB-B450-A2F5EF60BA3B}</Property>
 				<Property Name="DistPart[0].SoftDep[6].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[6].productName" Type="Str">NI LabVIEW Real-Time NBFifo 2014</Property>
-				<Property Name="DistPart[0].SoftDep[6].upgradeCode" Type="Str">{4372F3E3-5935-4012-93AB-B6710CE24920}</Property>
+				<Property Name="DistPart[0].SoftDep[6].productName" Type="Str">NI Deployment Framework 2017</Property>
+				<Property Name="DistPart[0].SoftDep[6].upgradeCode" Type="Str">{838942E4-B73C-492E-81A3-AA1E291FD0DC}</Property>
 				<Property Name="DistPart[0].SoftDep[7].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[0].SoftDep[7].productName" Type="Str">NI VC2008MSMs</Property>
-				<Property Name="DistPart[0].SoftDep[7].upgradeCode" Type="Str">{FDA3F8BB-BAA9-45D7-8DC7-22E1F5C76315}</Property>
-				<Property Name="DistPart[0].SoftDep[8].exclude" Type="Bool">false</Property>
-				<Property Name="DistPart[0].SoftDep[8].productName" Type="Str">NI VC2010MSMs</Property>
-				<Property Name="DistPart[0].SoftDep[8].upgradeCode" Type="Str">{EFBA6F9E-F934-4BD7-AC51-60CCA480489C}</Property>
-				<Property Name="DistPart[0].SoftDep[9].exclude" Type="Bool">true</Property>
-				<Property Name="DistPart[0].SoftDep[9].productName" Type="Str">NI mDNS Responder 14.0</Property>
-				<Property Name="DistPart[0].SoftDep[9].upgradeCode" Type="Str">{9607874B-4BB3-42CB-B450-A2F5EF60BA3B}</Property>
-				<Property Name="DistPart[0].SoftDepCount" Type="Int">12</Property>
-				<Property Name="DistPart[0].upgradeCode" Type="Str">{9F8AFFE4-BC38-4169-A689-2A0236519330}</Property>
+				<Property Name="DistPart[0].SoftDep[7].productName" Type="Str">NI Error Reporting 2017 (64-bit)</Property>
+				<Property Name="DistPart[0].SoftDep[7].upgradeCode" Type="Str">{785BE224-E5B2-46A5-ADCB-55C949B5C9C7}</Property>
+				<Property Name="DistPart[0].SoftDepCount" Type="Int">8</Property>
+				<Property Name="DistPart[0].upgradeCode" Type="Str">{0A5935DD-3D5B-4396-8769-038C205F86EA}</Property>
 				<Property Name="DistPart[1].flavorID" Type="Str">_full_</Property>
 				<Property Name="DistPart[1].productID" Type="Str">{ACA0F019-8166-47F0-A0A1-03ADD07227A1}</Property>
 				<Property Name="DistPart[1].productName" Type="Str">NI Measurement &amp; Automation Explorer 16.0</Property>
@@ -415,7 +403,7 @@
 				<Property Name="INST_productName" Type="Str">ConusUSB</Property>
 				<Property Name="INST_productVersion" Type="Str">1.0.32</Property>
 				<Property Name="InstSpecBitness" Type="Str">64-bit</Property>
-				<Property Name="InstSpecVersion" Type="Str">14008034</Property>
+				<Property Name="InstSpecVersion" Type="Str">17008006</Property>
 				<Property Name="MSI_arpCompany" Type="Str">Instruments J.Bot,S.A.</Property>
 				<Property Name="MSI_arpURL" Type="Str">www.jba.es</Property>
 				<Property Name="MSI_distID" Type="Str">{6FCEAB4B-D23C-49BA-BD10-7A9F94C145A3}</Property>
