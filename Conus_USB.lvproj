@@ -274,7 +274,7 @@
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Item[@Label='Conus2.ico' and @Type='Document']</Property>
-				<Property Name="Source[0].itemID" Type="Str">{5D88EF7C-2F5B-47C1-8644-D318CFA12135}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{10731BF1-6A7A-4EDF-AFD5-3E203FFF1BD3}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
