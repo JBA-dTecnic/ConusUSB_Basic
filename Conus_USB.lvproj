@@ -274,7 +274,7 @@
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/Conus2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{47BEC59D-141F-4861-92F1-4392D1FDC738}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{4378FA0B-C896-42CF-AFD4-4666E9327BF9}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Conus_USB.vi</Property>
@@ -413,7 +413,7 @@
 				<Property Name="INST_defaultDir" Type="Str">{A5B88828-3D1A-4214-B60E-483F4808DD5D}</Property>
 				<Property Name="INST_mediaSize" Type="Int">4700</Property>
 				<Property Name="INST_productName" Type="Str">ConusUSB</Property>
-				<Property Name="INST_productVersion" Type="Str">1.0.37</Property>
+				<Property Name="INST_productVersion" Type="Str">1.0.40</Property>
 				<Property Name="InstSpecBitness" Type="Str">64-bit</Property>
 				<Property Name="InstSpecVersion" Type="Str">17008006</Property>
 				<Property Name="MSI_arpCompany" Type="Str">Instruments J.Bot,S.A.</Property>
